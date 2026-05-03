@@ -46,7 +46,9 @@ public class LearnerController {
     public ResponseEntity<?> getLearnerByUser(Principal principal){
         String username = principal.getName();
 
-        return ResponseEntity.status(HttpStatus.OK).body(learnerService.getLearnerByUser(username));
+        return ResponseEntity.ok(learnerService.getLearnerByUser(username));
+
+//        return ResponseEntity.status(HttpStatus.OK).body(learnerService.getLearnerByUser(username));
     }
 
     @PutMapping("learner/update/{id}")

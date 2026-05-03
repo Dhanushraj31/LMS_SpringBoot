@@ -29,7 +29,7 @@ public class SecurityConfig {
                         .requestMatchers("/api/user/get-token").authenticated()
                         .requestMatchers("/api/user/details").authenticated()
                         .requestMatchers("/api/learner/add").permitAll()
-                        .requestMatchers("/api/learner/get").hasAuthority("LEARNER")
+                        .requestMatchers("/api/learner/add").hasAuthority("LEARNER")
                         .requestMatchers("/api/author/add").permitAll()
                         .requestMatchers("/api/course/get-all").permitAll()
                         .requestMatchers("/api/course/add").hasAnyAuthority("AUTHOR","EXECUTIVE")
@@ -42,6 +42,7 @@ public class SecurityConfig {
 
     @Bean
     PasswordEncoder encoder(){
+
         return new BCryptPasswordEncoder();
     }
 

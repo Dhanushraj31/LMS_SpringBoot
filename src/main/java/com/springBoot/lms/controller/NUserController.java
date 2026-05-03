@@ -48,7 +48,7 @@ public class NUserController {
     * AIM : to get details based on logIn User role
     * METHOD : GET
     * Input : Principal interface to get logIn username
-    * Response : Based on role of the logzin user
+    * Response : Based on role of the login user
     */
 
     @GetMapping("/details")
